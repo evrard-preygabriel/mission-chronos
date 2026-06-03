@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission Chronos</title>
+</head>
+<body>
 
+  <header>
+    <p>Projet histoire de l’informatique</p>
+    <h1>Mission Chronos</h1>
+    <h2>Voyage dans le temps numérique</h2>
+
+    <p>
+      En 2126, les archives numériques de l’humanité ont été effacées.
+      Ta mission : voyager dans le passé pour retrouver les grandes dates
+      de l’histoire de l’informatique.
+    </p>
+
+    <button>Commencer la mission</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Prologue</h2>
+      <p>
+        L’ordinateur central de l’Agence Chronos a perdu la mémoire.
+        Pour le réparer, il faut récupérer 100 artefacts numériques,
+        chacun lié à une invention, une personne ou une découverte importante.
+      </p>
+    </section>
+
+    <section>
+      <h2>Premières escales temporelles</h2>
+
+      <article>
+        <h3>1642 — La Pascaline</h3>
+        <p>
+          Blaise Pascal invente une machine capable d’effectuer des calculs.
+          C’est l’un des ancêtres de la calculatrice.
+        </p>
+      </article>
+
+      <article>
+        <h3>1843 — Ada Lovelace</h3>
+        <p>
+          Ada Lovelace écrit le premier algorithme pensé pour une machine.
+          Elle est souvent considérée comme la première programmeuse.
+        </p>
+      </article>
+
+      <article>
+        <h3>1936 — Alan Turing</h3>
+        <p>
+          Alan Turing imagine une machine théorique capable de résoudre
+          des problèmes grâce à des instructions.
+        </p>
+      </article>
+
+      <article>
+        <h3>1946 — ENIAC</h3>
+        <p>
+          L’ENIAC est présenté au public. C’est l’un des premiers grands
+          ordinateurs électroniques programmables.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mission Chronos — Histoire de l’informatique</p>
+  </footer>
+
+</body>
+</html>
